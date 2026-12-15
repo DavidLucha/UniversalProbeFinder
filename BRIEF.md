@@ -23,7 +23,7 @@ and regions. Upstream `main` (March 2024) is unchanged here; all changes are on 
 | ZETA | `zetatest` submodule (init it after cloning) |
 | Mac clone | `~/Code/UniversalProbeFinder` on `APv2_loader` |
 
-Data layout read by `UPF_OpenSession` (under `SessionRoot`, normally `~/Data/probe_recon`):
+Data layout read by `UPF_OpenSession` (under `SessionRoot`, normally `~/Data/test_data`):
 `<mouse>/histology/**/AP_histology_processing.mat`, `<mouse>/<rec>/kilosort/` (every `cluster*.tsv`
 is loaded), `<mouse>/<rec>/upf/` (probe files, `upf_autofit.py` output).
 
